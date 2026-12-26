@@ -8,3 +8,4 @@ target/
 out/
 bin/
 .DS_Store
+db.properties
